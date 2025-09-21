@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "titre": "Section des câbles éclairage",
+    "description": "La section minimale pour un circuit d'éclairage est de 1,5 mm²."
+  },
+  {
+    "id": 2,
+    "titre": "Protection différentielle",
+    "description": "Un différentiel de 30 mA est obligatoire pour les circuits domestiques."
+  },
+  {
+    "id": 3,
+    "titre": "Circuit prises",
+    "description": "La section minimale pour un circuit prises est de 2,5 mm², max. 8 points par circuit."
+  },
+  {
+    "id": 4,
+    "titre": "Circuit cuisinière électrique",
+    "description": "Circuit dédié avec section 6 mm² minimum, protection 32A, sans autre appareil sur le circuit."
+  },
+  {
+    "id": 5,
+    "titre": "Circuit four électrique",
+    "description": "Circuit dédié avec section 2,5 mm² minimum, protection 20A maximum."
+  },
+  {
+    "id": 6,
+    "titre": "Circuit chauffe-eau",
+    "description": "Circuit dédié avec section 2,5 mm² minimum, protection 20A, avec contacteur jour/nuit."
+  },
+  {
+    "id": 7,
+    "titre": "Circuit lave-linge/lave-vaisselle",
+    "description": "Circuit dédié avec section 2,5 mm², protection 20A, prise avec terre obligatoire."
+  },
+  {
+    "id": 8,
+    "titre": "Hauteur des prises",
+    "description": "Prises de courant à minimum 5 cm du sol, maximum 1,30 m (sauf cas particuliers)."
+  },
+  {
+    "id": 9,
+    "titre": "Prises salle de bain",
+    "description": "Interdites dans un rayon de 60 cm autour de la baignoire/douche (volume 1)."
+  },
+  {
+    "id": 10,
+    "titre": "Éclairage salle de bain",
+    "description": "Indice de protection minimum IP44 dans les volumes 1 et 2."
+  },
+  {
+    "id": 11,
+    "titre": "Liaison équipotentielle",
+    "description": "Obligatoire dans la salle de bain, reliant toutes les masses métalliques."
+  },
+  {
+    "id": 12,
+    "titre": "Tableau électrique",
+    "description": "Indice de protection minimum IP30, hauteur de manœuvre entre 0,9 m et 1,8 m."
+  },
+  {
+    "id": 13,
+    "titre": "Disjoncteur général",
+    "description": "Obligatoire à l'origine de l'installation, facilement accessible."
+  },
+  {
+    "id": 14,
+    "titre": "Mise à la terre",
+    "description": "Résistance de terre ≤ 30 Ω, conducteur de terre en cuivre 16 mm² minimum."
+  },
+  {
+    "id": 15,
+    "titre": "Prises extérieures",
+    "description": "Indice de protection minimum IP55, avec différentiel 30 mA obligatoire."
+  },
+  {
+    "id": 16,
+    "titre": "Éclairage extérieur",
+    "description": "Indice de protection minimum IP44, hauteur minimum 2,25 m si accessible."
+  },
+  {
+    "id": 17,
+    "titre": "Section minimale cave/grenier",
+    "description": "Circuit éclairage 1,5 mm², circuit prises 2,5 mm² même pour locaux non habitables."
+  },
+  {
+    "id": 18,
+    "titre": "Protection courts-circuits",
+    "description": "Fusible ou disjoncteur adapté à la section : 16A max pour 2,5 mm², 10A max pour 1,5 mm²."
+  },
+  {
+    "id": 19,
+    "titre": "Prises de courant minimum",
+    "description": "Minimum 1 prise par 4 m² de surface au sol, minimum 3 prises par pièce principale."
+  },
+  {
+    "id": 20,
+    "titre": "Éclairage minimum",
+    "description": "Au minimum 1 point d'éclairage par pièce, commandé par interrupteur."
+  },
+  {
+    "id": 21,
+    "titre": "Couleurs des conducteurs",
+    "description": "Bleu pour le neutre, vert/jaune pour la terre, autres couleurs pour les phases."
+  },
+  {
+    "id": 22,
+    "titre": "Section conducteur de terre",
+    "description": "Même section que les conducteurs actifs jusqu'à 16 mm², minimum 16 mm² au-delà."
+  },
+  {
+    "id": 23,
+    "titre": "Gaines et conduits",
+    "description": "Diamètre intérieur ≥ 1,33 fois le diamètre du câble, taux de remplissage max 40%."
+  },
+  {
+    "id": 24,
+    "titre": "Hauteur interrupteurs",
+    "description": "Entre 0,9 m et 1,3 m du sol, côté poignée de la porte à l'ouverture."
+  },
+  {
+    "id": 25,
+    "titre": "VMC (Ventilation)",
+    "description": "Circuit dédié, section 1,5 mm², protection 10A, alimentation permanente."
+  },
+  {
+    "id": 26,
+    "titre": "Chauffage électrique",
+    "description": "Section selon puissance : 1,5 mm²/10A jusqu'à 2300W, 2,5 mm²/20A jusqu'à 4600W."
+  },
+  {
+    "id": 27,
+    "titre": "Boîte de dérivation",
+    "description": "Accessibles, fixées solidement, avec bornes de raccordement appropriées."
+  },
+  {
+    "id": 28,
+    "titre": "Piscine - Volume 0",
+    "description": "Aucun appareillage électrique autorisé, étanchéité totale requise."
+  },
+  {
+    "id": 29,
+    "titre": "Piscine - Volume 1",
+    "description": "Seuls appareils TBTS 12V autorisés, transformateur hors volume."
+  },
+  {
+    "id": 30,
+    "titre": "Contrôle électrique",
+    "description": "Contrôle obligatoire par organisme agréé pour nouvelle installation > 1 kW."
+  }
+]
