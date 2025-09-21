@@ -1,13 +1,29 @@
-import React from "react";
 import { View, Text, Button, StyleSheet } from "react-native";
 
 export default function Accueil({ navigation }) {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>🔌 Application Électricien</Text>
-      <Button title="📘 Guide RGIE" onPress={() => navigation.navigate("RgieGuide")} />
-      <Button title="✅ Check-list Conformité" onPress={() => navigation.navigate("Checklist")} />
-      <Button title="🧮 Calculateur" onPress={() => navigation.navigate("Calculateur")} />
+      <View style={styles.menu}>
+        <View style={styles.menuItem}>
+          <Button
+            title="📘 Guide RGIE"
+            onPress={() => navigation.navigate("RgieGuide")}
+          />
+        </View>
+        <View style={styles.menuItem}>
+          <Button
+            title="✅ Check-list Conformité"
+            onPress={() => navigation.navigate("Checklist")}
+          />
+        </View>
+        <View style={styles.menuItem}>
+          <Button
+            title="🧮 Calculateur"
+            onPress={() => navigation.navigate("Calculateur")}
+          />
+        </View>
+      </View>
     </View>
   );
 }
@@ -24,5 +40,13 @@ const styles = StyleSheet.create({
     fontSize: 24,
     fontWeight: "bold",
     marginBottom: 30,
+  },
+  menu: {
+    width: "100%",
+    alignItems: "center",
+  },
+  menuItem: {
+    width: "80%",
+    marginVertical: 8,
   },
 });
