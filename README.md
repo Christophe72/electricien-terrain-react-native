@@ -2,15 +2,42 @@
 
 Une application mobile React Native/Expo complète pour les électriciens professionnels, conforme aux normes RGIE (Règlement Général sur les Installations Électriques) belges.
 
+## 🆕 **Nouveautés - Version 2.0**
+
+### 📉 **Calculateur de Chute de Tension**
+
+Nouvelle fonctionnalité majeure qui permet aux électriciens de :
+
+- **Calculer précisément** la chute de tension dans les installations
+- **Vérifier la conformité RGIE** automatiquement (≤3% résidentiel, ≤5% industriel)
+- **Choisir le matériau** (cuivre/aluminium) et type de courant (mono/tri)
+- **Obtenir la tension finale** et le pourcentage de chute
+- **Interface intuitive** avec onglets pour basculer entre calculateurs
+
+🎯 **Formules précises :** `R = ρ×L/S`, `ΔU = 2×R×I` (mono), `ΔU = √3×R×I` (tri)
+
+---
+
 ## 📱 Fonctionnalités
 
 ### 🧮 **Calculateur Électrique**
+
+**Calculateur de Disjoncteur :**
 
 - Calcul automatique de l'intensité (monophasé/triphasé)
 - Recommandation du calibre de disjoncteur
 - Calcul de la section de câble adaptée
 - Type de courbe de protection (B, C, D)
 - Support formules : `I = P/U` (mono) et `I = P/(U×√3)` (tri)
+
+**Calculateur de Chute de Tension :** 🆕
+
+- Calcul précis de la chute de tension dans les câbles
+- Support matériaux : Cuivre et Aluminium
+- Évaluation automatique conformité RGIE (≤3% résidentiel, ≤5% industriel)
+- Calcul résistance : `R = ρ × L / S`
+- Formules : `ΔU = 2×R×I` (mono) et `ΔU = √3×R×I` (tri)
+- Interface avec onglets pour basculer facilement
 
 ### ✅ **Checklist Conformité RGIE**
 
@@ -80,28 +107,42 @@ npm start
 
 ```
 app-electricien/
-├── screens/           # Écrans de l'application
-│   ├── Accueil.js    # Écran principal
-│   ├── Calculateur.js # Calculateur électrique
-│   ├── Checklist.js  # Checklist RGIE
-│   └── RgieGuide.js  # Guide des règles
+├── screens/                    # Écrans de l'application
+│   ├── Accueil.js             # Écran principal avec navigation
+│   ├── Calculateur.js         # Calculateurs électriques (disjoncteur + chute tension)
+│   ├── Checklist.js           # Checklist conformité RGIE
+│   └── RgieGuide.js           # Guide des règles RGIE
 ├── data/
-│   └── rgie.json     # Base de données des règles RGIE
-├── assets/           # Images et icônes
-│   ├── icon.png      # Icône de l'app
-│   ├── splash.png    # Écran de démarrage
+│   └── rgie.json              # Base de données des 30 règles RGIE
+├── assets/                    # Images et icônes
+│   ├── icon.png               # Icône de l'app
+│   ├── splash.png             # Écran de démarrage
 │   └── ...
-├── App.js           # Point d'entrée principal
-├── app.json         # Configuration Expo
-└── package.json     # Dépendances et scripts
+├── App.js                     # Point d'entrée principal
+├── app.json                   # Configuration Expo
+└── package.json               # Dépendances et scripts
 ```
 
 ## 📊 Calculs Supportés
 
 ### Formules Électriques
 
+**Calcul d'Intensité :**
+
 - **Monophasé** : `I = P / U`
 - **Triphasé** : `I = P / (U × √3)`
+
+**Calcul de Chute de Tension :** 🆕
+
+- **Résistance du conducteur** : `R = ρ × L / S`
+- **Chute monophasée** : `ΔU = 2 × R × I`
+- **Chute triphasée** : `ΔU = √3 × R × I`
+- **Pourcentage de chute** : `(ΔU / U) × 100`
+
+**Résistivités des matériaux :**
+
+- **Cuivre (Cu)** : 0,0175 Ω.mm²/m
+- **Aluminium (Al)** : 0,029 Ω.mm²/m
 
 ### Calibres de Disjoncteurs
 
@@ -120,6 +161,7 @@ L'application respecte les dernières normes RGIE belges :
 - **Circuits électriques** (sections minimales)
 - **Protections** (différentiel 30mA, disjoncteurs)
 - **Mise à la terre** (résistance ≤ 30Ω)
+- **Chute de tension** 🆕 (≤ 3% résidentiel, ≤ 5% industriel)
 - **Salle de bain** (volumes de sécurité)
 - **Installations extérieures** (indices IP)
 - **Hauteurs réglementaires**
@@ -153,13 +195,15 @@ expo build
 ## 📋 Checklist d'Installation
 
 - [ ] Node.js installé
-- [ ] Dépendances npm installées
+- [ ] Dépendances npm installées (`@react-native-picker/picker@2.7.5`)
 - [ ] Expo CLI configuré
 - [ ] Application démarrée sans erreur
 - [ ] QR code scannable
 - [ ] Navigation fonctionnelle
-- [ ] Calculateur opérationnel
+- [ ] Calculateur de disjoncteur opérationnel
+- [ ] **Calculateur de chute de tension fonctionnel** 🆕
 - [ ] Checklist interactive
+- [ ] Onglets de navigation entre calculateurs
 
 ## 🐛 Résolution de Problèmes
 
@@ -197,12 +241,14 @@ npm start -- --tunnel
 
 ## 📈 Roadmap
 
-- [ ] Calculateur de chute de tension
+- [x] Calculateur de chute de tension ✅ **Implémenté !**
 - [ ] Base de données matériel électrique
 - [ ] Export des checklists en PDF
 - [ ] Mode hors ligne complet
 - [ ] Calculateur photovoltaïque
 - [ ] Intégration caméra pour QR codes matériel
+- [ ] Calculateur de court-circuit
+- [ ] Générateur de schémas électriques
 
 ## 🤝 Contribution
 
